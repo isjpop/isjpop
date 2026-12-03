@@ -68,7 +68,7 @@ I build software that saves real time and money. At **Cisco** I built incident t
 
 | | Role | When |
 |---|---|---|
-| <img src="https://img.shields.io/badge/-Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco" /> | **Software Engineer Intern**: built an incident management platform (Django REST + React) and an AI SRE agent on the Claude Agent SDK. Audited 60K+ lines of code with Claude skills and MCP servers, consolidating 600+ runbooks | May – Aug 2026 |
+| **Cisco** | **Software Engineer Intern**: built an incident management platform (Django REST + React) and an AI SRE agent on the Claude Agent SDK. Audited 60K+ lines of code with Claude skills and MCP servers, consolidating 600+ runbooks | May – Aug 2026 |
 | **Tatari Systems** | **Software Engineer Intern**: built React data visualizations and animations for internal teams and clients | Jan – May 2026 |
 | **Texas A&M** | **Undergraduate Research Assistant, AI/ML**: built a VR/AR immersive learning platform with RAG that improved cultural competency in emerging leaders by up to 27% | Feb 2025 – Jan 2026 |
 | **JPL Fencing & Construction** | **Founder & Principal in Charge**: led a crew of three across 35+ projects in four cities, cut build times by 35% and grew sales 15% YoY | Oct 2020 – Present |
