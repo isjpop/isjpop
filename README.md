@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=900&color=F5A524&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Juan+Pablo+%F0%9F%91%8B;Software+Engineer+%40+Texas+A%26M;Full-Stack+%C2%B7+AI+Tooling+%C2%B7+Founder;I+build+things+that+go+fast+%F0%9F%8F%8E%EF%B8%8F" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3200&pause=900&color=F5A524&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Juan+Pablo+%F0%9F%91%8B;Computer+Science+%40+Texas+A%26M;Full-Stack+%C2%B7+AI+Tooling+%C2%B7+Founder" alt="Typing intro" />
 
 **Computer Science @ Texas A&M University · Class of 2028 · Austin, TX**
 
 <a href="https://www.linkedin.com/in/juanpablo-floresvillarreal/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;
 <a href="mailto:jpfloresv06@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>&nbsp;
+<a href="https://github.com/isjpop"><img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" /></a>
 
 </div>
 
@@ -76,19 +77,19 @@ I build software that saves real time and money. At **Cisco** I built incident t
 
 ### Featured projects
 
-**Personal website (https://juan-pablo-flores-villarreal.onrender.com/)**: a scroll-driven 3D drive through a twilight mountain road. A great way to learn about me while going on a scenic drive.
+**Personal website: (https://juan-pablo-flores-villarreal.onrender.com/)**: a scroll-driven 3D drive through a twilight mountain road. A great way to learn about me while going on a scenic drive.
 `React` `Three.js` `React Three Fiber` `TypeScript` `Vite`
 
 **Life Leaf**: *Congressional App Challenge Finalist*. An iOS wellness app that tracks sleep, exercise and habits, detects changes over time, and sends personalized notifications. Its database scales to 10,000+ users.
 `Swift` `SwiftUI` `Realm`
 
-**Breifly (https://github.com/isjpop/breifly)**: My source of daily news. Fetches from various sources across finance, business, technology, and breaking news. Utilizines Gemini to summarize articles for quick insight.
+**Breifly: (https://github.com/isjpop/breifly)**: My source of daily news. Fetches from various sources across finance, business, technology, and breaking news. Utilizines Gemini to summarize articles for quick insight.
 `React` `TypeScript` `Flask` `Docker` 
 
 ---
 
 <div align="center">
 
-**Outside of code:** Personal Finance · Photography · Traveling · Running · Cars
+**Outside of code:** Personal Finance · Chess · Cubing · Running · Cars
 
 </div>
